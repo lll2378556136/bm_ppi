@@ -20,6 +20,7 @@ pyreadr = ">=0.5.4,<0.6"
 joblib = ">=1.5.3,<2"
 cd-hit = ">=4.8.1,<5"
 seqkit = ">=2.13.0,<3"
+hhsuite = ">=3.3.0,<4"
 
 [pypi-dependencies]
 mkdocs = "*"
